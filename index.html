@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO -->
+  <title>Trade With Munaaf | Official Telegram Channel</title>
+  <meta name="description" content="Premium Telegram Channel for Nifty, BankNifty & Sensex Calls.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://joinmunafcomunity.lovable.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trade With Munaaf | Official Telegram Channel">
+  <meta property="og:description" content="Premium Telegram Channel for Nifty, BankNifty & Sensex Calls.">
+  <meta property="og:url" content="https://joinmunafcomunity.lovable.app/">
+  <meta property="og:site_name" content="Trade With Munaaf">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trade With Munaaf | Official Telegram Channel">
+  <meta name="twitter:description" content="Premium Telegram Channel for Nifty, BankNifty & Sensex Calls.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23161B22'/%3E%3Ccircle cx='50' cy='50' r='38' fill='none' stroke='%2322D39F' stroke-width='4'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-size='40' fill='%2322D39F'%3ET%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===================== CSS VARIABLES ===================== */
+    :root {
+      --bg: #161B22;
+      --accent: #22D39F;
+      --accent-light: #7EF0DA;
+      --accent-dark: #27D7C7;
+      --glow: rgba(34, 211, 159, 0.45);
+      --glow-soft: rgba(34, 211, 159, 0.18);
+      --text-white: #FFFFFF;
+      --text-grey: #8B949E;
+      --text-muted: #6E7681;
+      --card-bg: rgba(22, 27, 34, 0.85);
+      --card-border: rgba(34, 211, 159, 0.25);
+      --gradient-btn: linear-gradient(135deg, #7EF0DA 0%, #27D7C7 100%);
+      --radius-pill: 999px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-glow: 0 0 30px rgba(34, 211, 159, 0.45), 0 0 60px rgba(34, 211, 159, 0.2);
+      --shadow-glow-sm: 0 0 15px rgba(34, 211, 159, 0.35);
+      --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ===================== RESET ===================== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--bg);
+      color: var(--text-white);
+      min-height: 100vh;
+      line-height: 1.5;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ===================== LAYOUT ===================== */
+    .page {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 20px 18px 32px;
+      position: relative;
+    }
+
+    /* Ambient background glow */
+    .page::before {
+      content: '';
+      position: fixed;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle, rgba(34, 211, 159, 0.12) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .page > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ===================== ANIMATIONS ===================== */
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 211, 159, 0.7); }
+      50% { opacity: 0.85; transform: scale(1.15); box-shadow: 0 0 0 6px rgba(34, 211, 159, 0); }
+    }
+
+    @keyframes glow-pulse {
+      0%, 100% { box-shadow: 0 0 20px rgba(34, 211, 159, 0.35), 0 0 40px rgba(34, 211, 159, 0.15); }
+      50% { box-shadow: 0 0 30px rgba(34, 211, 159, 0.55), 0 0 60px rgba(34, 211, 159, 0.25); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes float-btn {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes gradient-shift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes border-glow {
+      0%, 100% { border-color: rgba(34, 211, 159, 0.35); box-shadow: 0 0 15px rgba(34, 211, 159, 0.2), inset 0 0 15px rgba(34, 211, 159, 0.03); }
+      50% { border-color: rgba(34, 211, 159, 0.65); box-shadow: 0 0 25px rgba(34, 211, 159, 0.4), inset 0 0 20px rgba(34, 211, 159, 0.05); }
+    }
+
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes shimmer {
+      0% { left: -100%; }
+      100% { left: 200%; }
+    }
+
+    @keyframes ripple-expand {
+      to { transform: scale(4); opacity: 0; }
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===================== LIVE BADGE ===================== */
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(34, 211, 159, 0.45);
+      background: rgba(34, 211, 159, 0.06);
+      box-shadow: 0 0 20px rgba(34, 211, 159, 0.2);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin: 0 auto 22px;
+      animation: glow-pulse 3s ease-in-out infinite;
+    }
+
+    .live-badge__dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      animation: pulse-dot 1.8s ease-in-out infinite;
+    }
+
+    .live-badge-wrap {
+      text-align: center;
+      animation: fade-up 0.6s ease forwards;
+    }
+
+    /* ===================== PROFILE ===================== */
+    .profile {
+      text-align: center;
+      margin-bottom: 20px;
+      animation: fade-up 0.7s ease 0.1s both;
+    }
+
+    .profile__avatar-wrap {
+      position: relative;
+      width: 118px;
+      height: 118px;
+      margin: 0 auto 14px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .profile__avatar-ring {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, #7EF0DA, #22D39F, #27D7C7);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .profile__avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--bg);
+      background: #1c2330;
+    }
+
+    .profile__verified {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      width: 26px;
+      height: 26px;
+      background: var(--accent);
+      border-radius: 50%;
+      border: 2.5px solid var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 12px rgba(34, 211, 159, 0.5);
+    }
+
+    .profile__verified svg {
+      width: 13px;
+      height: 13px;
+      fill: var(--bg);
+    }
+
+    .profile__name {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .profile__subtitle {
+      font-size: 13px;
+      color: var(--text-grey);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .profile__rating {
+      font-size: 13px;
+      color: var(--text-grey);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .profile__stars {
+      color: #FBBF24;
+      letter-spacing: 1px;
+      font-size: 14px;
+    }
+
+    /* ===================== STATS CARDS ===================== */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+      animation: fade-up 0.7s ease 0.2s both;
+    }
+
+    .stat-card {
+      background: rgba(13, 17, 23, 0.7);
+      border: 1px solid rgba(34, 211, 159, 0.22);
+      border-radius: var(--radius-md);
+      padding: 14px 8px 12px;
+      box-shadow: 0 0 12px rgba(34, 211, 159, 0.08);
+      text-align: center;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      cursor: default;
+    }
+
+    .stat-card:hover {
+      transform: scale(1.06) translateY(-3px);
+      border-color: rgba(34, 211, 159, 0.55);
+      box-shadow: 0 0 25px rgba(34, 211, 159, 0.35), 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .stat-card__icon {
+      font-size: 16px;
+      margin-bottom: 4px;
+      line-height: 1;
+    }
+
+    .stat-card__value {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.2;
+      margin-bottom: 2px;
+    }
+
+    .stat-card__label {
+      font-size: 10px;
+      color: var(--text-grey);
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    /* ===================== HEADLINE ===================== */
+    .headline {
+      text-align: center;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+      padding: 0 2px;
+    }
+
+    .headline .highlight {
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .subtext {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-grey);
+      line-height: 1.55;
+      margin-bottom: 18px;
+      padding: 0 4px;
+    }
+
+    /* ===================== JOINED TODAY CARD ===================== */
+    .joined-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(34, 211, 159, 0.4);
+      background: rgba(34, 211, 159, 0.04);
+      margin-bottom: 18px;
+      animation: border-glow 3s ease-in-out infinite;
+    }
+
+    .joined-card__left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-white);
+      flex: 1;
+      min-width: 0;
+    }
+
+    .joined-card__left span.count {
+      white-space: nowrap;
+    }
+
+    .joined-card__divider {
+      width: 1px;
+      height: 28px;
+      background: rgba(34, 211, 159, 0.35);
+      flex-shrink: 0;
+    }
+
+    .joined-card__right {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .joined-card__right .limited {
+      font-size: 10px;
+      color: var(--text-grey);
+      line-height: 1.3;
+    }
+
+    .joined-card__right .free {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.3;
+    }
+
+    /* Compact joined pill (secondary) */
+    .joined-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(34, 211, 159, 0.4);
+      background: rgba(34, 211, 159, 0.04);
+      font-size: 12px;
+      font-weight: 600;
+      margin: 0 auto 16px;
+      animation: border-glow 3s ease-in-out infinite;
+    }
+
+    .joined-pill-wrap {
+      text-align: center;
+    }
+
+    /* ===================== CTA BUTTON ===================== */
+    .cta-wrap {
+      margin-bottom: 22px;
+      animation: float-btn 3.5s ease-in-out infinite;
+    }
+
+    .cta-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+      padding: 16px 20px;
+      border: none;
+      border-radius: var(--radius-pill);
+      background: var(--gradient-btn);
+      background-size: 200% 200%;
+      animation: gradient-shift 4s ease infinite;
+      color: #0D1117;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-glow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .cta-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
+      transform: skewX(-20deg);
+      transition: none;
+    }
+
+    .cta-btn:hover {
+      transform: scale(1.04) translateY(-2px);
+      box-shadow: 0 0 40px rgba(34, 211, 159, 0.6), 0 0 80px rgba(34, 211, 159, 0.3), 0 12px 32px rgba(0,0,0,0.25);
+    }
+
+    .cta-btn:hover::before {
+      animation: shimmer 0.8s ease forwards;
+    }
+
+    .cta-btn:active {
+      transform: scale(0.97);
+    }
+
+    .cta-btn .ripple {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.45);
+      transform: scale(0);
+      animation: ripple-expand 0.6s ease-out forwards;
+      pointer-events: none;
+    }
+
+    /* ===================== BENEFITS ===================== */
+    .benefits {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .benefit-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+      background: rgba(13, 17, 23, 0.6);
+      border: 1px solid rgba(34, 211, 159, 0.12);
+      border-radius: var(--radius-md);
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition), background var(--transition);
+    }
+
+    .benefit-card:hover {
+      transform: translateX(6px);
+      border-color: rgba(34, 211, 159, 0.35);
+      background: rgba(34, 211, 159, 0.04);
+      box-shadow: 0 0 20px rgba(34, 211, 159, 0.15);
+    }
+
+    .benefit-card__check {
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+      border-radius: 50%;
+      background: rgba(34, 211, 159, 0.15);
+      border: 1px solid rgba(34, 211, 159, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 10px rgba(34, 211, 159, 0.2);
+    }
+
+    .benefit-card__check svg {
+      width: 14px;
+      height: 14px;
+      stroke: var(--accent);
+      stroke-width: 2.5;
+      fill: none;
+    }
+
+    .benefit-card__text {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-white);
+      line-height: 1.35;
+    }
+
+    /* ===================== LIMITED TIME NOTE ===================== */
+    .limited-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: -8px;
+      margin-bottom: 24px;
+    }
+
+    /* ===================== DISCLAIMER ===================== */
+    .disclaimer {
+      text-align: center;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      padding: 0 6px;
+      margin-bottom: 20px;
+    }
+
+    .disclaimer strong {
+      color: var(--text-grey);
+      font-weight: 700;
+    }
+
+    /* ===================== FOOTER ===================== */
+    .dev-footer {
+      text-align: center;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .dev-footer a {
+      font-size: 11px;
+      color: var(--text-muted);
+      transition: color 0.3s ease;
+    }
+
+    .dev-footer a:hover {
+      color: var(--accent);
+    }
+
+    /* ===================== RESPONSIVE ===================== */
+    @media (max-width: 360px) {
+      .page { padding: 16px 14px 28px; }
+      .headline { font-size: 17px; }
+      .stat-card__value { font-size: 15px; }
+      .joined-card { flex-direction: column; border-radius: var(--radius-lg); padding: 12px; }
+      .joined-card__divider { width: 80%; height: 1px; }
+      .joined-card__right { text-align: center; }
+      .cta-btn { font-size: 13.5px; padding: 14px 16px; }
+    }
+
+    @media (min-width: 421px) {
+      .page { padding-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="page">
+
+    <!-- LIVE BADGE -->
+    <div class="live-badge-wrap">
+      <div class="live-badge">
+        <span class="live-badge__dot"></span>
+        <span>LIVE • <span id="traders-count">5,747</span> traders online now</span>
+      </div>
+    </div>
+
+    <!-- PROFILE -->
+    <section class="profile">
+      <div class="profile__avatar-wrap">
+        <div class="profile__avatar-ring">
+          <img
+            class="profile__avatar"
+            src="trader-munaaf.png"
+            alt="Trade with Munaaf"
+            width="112"
+            height="112"
+            loading="lazy"
+            onerror="this.src=''"
+          >
+        </div>
+        <div class="profile__verified" aria-label="Verified">
+          <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+        </div>
+      </div>
+      <h1 class="profile__name">Trade with Munaaf</h1>
+      <p class="profile__subtitle">🏆 India's No.1 Stock Market Channel</p>
+      <div class="profile__rating">
+        <span class="profile__stars">⭐⭐⭐⭐⭐</span>
+        <span>(4.9/5 rating)</span>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-card__icon">👥</div>
+        <div class="stat-card__value" data-count="50" data-suffix="K+">50K+</div>
+        <div class="stat-card__label">Subscribers</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__icon">🕒</div>
+        <div class="stat-card__value">5+ Yrs</div>
+        <div class="stat-card__label">Experience</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__icon">✨</div>
+        <div class="stat-card__value" data-count="100" data-suffix="%">100%</div>
+        <div class="stat-card__label">Free Access</div>
+      </div>
+    </section>
+
+    <!-- HEADLINE -->
+    <section class="reveal">
+      <h2 class="headline">
+        Join Free Now Trade with Munaaf Channel and get daily premium calls for
+        <span class="highlight">NIFTY,<br>BANKNIFTY &amp;<br>SENSEX</span>
+        with
+        <span class="highlight">95% accuracy</span>
+        &amp;
+        <span class="highlight">Account Handling Work</span>
+      </h2>
+      <p class="subtext">Join thousands of traders receiving free market updates, analysis,</p>
+    </section>
+
+    <!-- JOINED TODAY CARD -->
+    <section class="reveal">
+      <div class="joined-card">
+        <div class="joined-card__left">
+          <span>⚡🔥</span>
+          <span class="count"><span id="joined-count">7,589</span> people joined today!</span>
+        </div>
+        <div class="joined-card__divider"></div>
+        <div class="joined-card__right">
+          <div class="limited">Limited time:</div>
+          <div class="free">100% FREE access</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIMARY CTA -->
+    <section class="reveal cta-wrap">
+      <a
+        href="https://t.me/+slrnecGtgNQ2YjY1"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cta-btn telegram-cta"
+        id="cta-primary"
+      >
+        Join Free Telegram Channel
+      </a>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits reveal">
+      <div class="benefit-card">
+        <div class="benefit-card__check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <span class="benefit-card__text">Daily Nifty &amp; BankNifty Levels</span>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-card__check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <span class="benefit-card__text">No Paid Tips — Purely Educational</span>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-card__check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <span class="benefit-card__text">5+ Years of Market Experience</span>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-card__check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <span class="benefit-card__text">50,000+ Subscribers Trust Us</span>
+      </div>
+    </section>
+
+    <!-- SECONDARY CTA SECTION -->
+    <section class="reveal">
+      <div class="joined-pill-wrap">
+        <div class="joined-pill">
+          <span>⚡🔥</span>
+          <span><span id="joined-count-2">7,589</span> people joined today!</span>
+        </div>
+      </div>
+      <div class="cta-wrap">
+        <a
+          href="https://t.me/+slrnecGtgNQ2YjY1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cta-btn telegram-cta"
+          id="cta-secondary"
+        >
+          Join Free Telegram Channel
+        </a>
+      </div>
+      <p class="limited-note">🕒 Limited time: 100% FREE access</p>
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section class="disclaimer reveal">
+      <p>
+        <strong>Disclaimer:</strong>
+        This channel is for educational and informational purposes only.
+        We do not provide investment advice or guaranteed returns.
+        Trading in the stock market involves risk.
+        Please consult your financial advisor before making any investment decisions.
+      </p>
+    </section>
+
+    <!-- DEVELOPER FOOTER -->
+    <footer class="dev-footer reveal">
+      <a id="dev-footer-link" href="https://api.whatsapp.com/send?phone=917597659475&text=META%20ADS%20SET-UP%20KARWANA%20HAI%20" target="_blank" rel="noopener noreferrer">
+        Hari Ads Agency ❤️
+      </a>
+    </footer>
+
+  </main>
+
+  <!-- Meta Pixel + App Logic -->
+  <script>
+    /* ===================== CONFIG — Edit these easily ===================== */
+    const PIXEL_ID = 'YOUR_PIXEL_ID';
+    const TELEGRAM_LINK = 'https://t.me/+slrnecGtgNQ2YjY1';
+    const WHATSAPP_LINK = 'https://wa.me/919876543210'; // ← Apna WhatsApp number yahan daalein
+
+    /* ===================== Meta Pixel Init ===================== */
+    (function initMetaPixel() {
+      if (!PIXEL_ID || PIXEL_ID === 'YOUR_PIXEL_ID') return;
+
+      !function(f,b,e,v,n,t,s){
+        if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s);
+      }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+      fbq('init', PIXEL_ID);
+      fbq('track', 'PageView');
+    })();
+
+    /* ===================== Pixel Event Tracker (no duplicates) ===================== */
+    const PixelTracker = (function () {
+      const fired = new Set();
+
+      function track(eventName, params) {
+        if (typeof fbq === 'undefined') return;
+        const key = eventName + JSON.stringify(params || {});
+        if (fired.has(key)) return;
+        fired.add(key);
+        fbq('track', eventName, params || {});
+      }
+
+      return {
+        pageView() {
+          /* Already fired on init */
+        },
+        viewContent() {
+          track('ViewContent', {
+            content_name: 'Trade With Munaaf Landing Page',
+            content_category: 'Telegram Channel'
+          });
+        },
+        lead() {
+          track('Lead', { content_name: 'Telegram Join Intent' });
+        },
+        initiateCheckout() {
+          track('InitiateCheckout', { content_name: 'Telegram Channel Join' });
+        },
+        subscribe() {
+          track('Subscribe', { value: 999, currency: 'INR' });
+        },
+        telegramClick() {
+          track('ViewContent', {
+            content_name: 'Trade With Munaaf Landing Page',
+            content_category: 'Telegram Channel'
+          });
+          track('Lead', { content_name: 'Telegram Join Intent' });
+          track('InitiateCheckout', { content_name: 'Telegram Channel Join' });
+          track('Subscribe', { value: 999, currency: 'INR' });
+        }
+      };
+    })();
+
+    /* ===================== Ripple Effect on CTA ===================== */
+    function createRipple(e, btn) {
+      const ripple = document.createElement('span');
+      ripple.classList.add('ripple');
+      const rect = btn.getBoundingClientRect();
+      const size = Math.max(rect.width, rect.height);
+      ripple.style.width = ripple.style.height = size + 'px';
+      ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+      ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+      btn.appendChild(ripple);
+      ripple.addEventListener('animationend', () => ripple.remove());
+    }
+
+    /* ===================== Count Up Animation ===================== */
+    function animateCount(el, target, suffix, duration) {
+      const start = performance.now();
+      const from = 0;
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.floor(from + (target - from) * eased);
+        el.textContent = current.toLocaleString('en-IN') + (suffix || '');
+        if (progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    /* ===================== Scroll Reveal ===================== */
+    function initScrollReveal() {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+      );
+      reveals.forEach((el) => observer.observe(el));
+    }
+
+    /* ===================== Live Traders Counter (subtle fluctuation) ===================== */
+    function initLiveCounter() {
+      const el = document.getElementById('traders-count');
+      if (!el) return;
+      let base = 5747;
+      setInterval(() => {
+        base += Math.floor(Math.random() * 5) - 2;
+        if (base < 5700) base = 5700;
+        if (base > 5800) base = 5800;
+        el.textContent = base.toLocaleString('en-IN');
+      }, 4000);
+    }
+
+    /* ===================== DOM Ready ===================== */
+    document.addEventListener('DOMContentLoaded', function () {
+
+      /* Footer WhatsApp link */
+      const footerLink = document.getElementById('dev-footer-link');
+      if (footerLink) footerLink.href = WHATSAPP_LINK;
+
+      /* ViewContent on page load */
+      PixelTracker.viewContent();
+
+      /* Count animations */
+      const joinedEl = document.getElementById('joined-count');
+      const joinedEl2 = document.getElementById('joined-count-2');
+      if (joinedEl) animateCount(joinedEl, 7589, '', 1800);
+      if (joinedEl2) animateCount(joinedEl2, 7589, '', 1800);
+
+      document.querySelectorAll('[data-count]').forEach((el) => {
+        const target = parseInt(el.dataset.count, 10);
+        const suffix = el.dataset.suffix || '';
+        animateCount(el, target, suffix, 1400);
+      });
+
+      /* Telegram CTA buttons */
+      document.querySelectorAll('.telegram-cta').forEach((btn) => {
+        btn.href = TELEGRAM_LINK;
+
+        btn.addEventListener('click', function (e) {
+          createRipple(e, btn);
+          PixelTracker.telegramClick();
+        });
+      });
+
+      /* Scroll reveal */
+      initScrollReveal();
+      initLiveCounter();
+    });
+  </script>
+
+  <!-- Meta Pixel noscript fallback -->
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1" alt="">
+  </noscript>
+
+</body>
+</html>
